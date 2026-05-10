@@ -823,6 +823,9 @@ button { font-family: inherit; }
   .hero-actions { justify-content: center; }
   .hero-visual { max-width: 400px; margin: 0 auto; order: -1; }
   
+  .badge-1 { right: 0; }
+  .badge-2 { left: -5%; }
+  
   .about-grid { grid-template-columns: 1fr; }
   .contact-wrap { grid-template-columns: 1fr; padding: 40px; }
 }
@@ -831,6 +834,9 @@ button { font-family: inherit; }
   .section { padding: 80px 0; }
   .section-title { margin-bottom: 40px; }
   .scroll-indicator { display: none; }
+  
+  .badge-1 { right: 0; }
+  .badge-2 { left: -2%; }
   
   .nav-links {
     position: fixed;
